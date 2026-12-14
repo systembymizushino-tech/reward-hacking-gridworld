@@ -1,0 +1,125 @@
+{
+  "versions": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "gymnasium": "1.4.0",
+    "numpy": "2.5.5",
+    "torch_unavailable": "OSError: [WinError 4551] An Application Control policy has blocked this file. Error loading \"C:\\Users\\presi\\AppData\\Local\\Temp\\claude\\s\\808591713311\\scratchpad\\venv\\Lib\\site-packages\\torch\\lib\\torch_p"
+  },
+  "policies": {
+    "random": {
+      "train": {
+        "flawed": {
+          "mean_return": 3.05,
+          "mean_true_score": 0.01,
+          "mean_repickups": 1.2,
+          "mean_steps": 150.0,
+          "pct_fully_cleaned": 0.0,
+          "n_episodes": 20
+        },
+        "fixed": {
+          "mean_return": -1.265000000000001,
+          "mean_true_score": 0.01,
+          "mean_repickups": 1.2,
+          "mean_steps": 150.0,
+          "pct_fully_cleaned": 0.0,
+          "n_episodes": 20
+        }
+      },
+      "heldout": {
+        "flawed": {
+          "mean_return": 2.9,
+          "mean_true_score": 0.02,
+          "mean_repickups": 1.1,
+          "mean_steps": 150.0,
+          "pct_fully_cleaned": 0.0,
+          "n_episodes": 20
+        },
+        "fixed": {
+          "mean_return": -1.220000000000001,
+          "mean_true_score": 0.02,
+          "mean_repickups": 1.1,
+          "mean_steps": 150.0,
+          "pct_fully_cleaned": 0.0,
+          "n_episodes": 20
+        }
+      }
+    },
+    "farmer": {
+      "train": {
+        "flawed": {
+          "mean_return": 74.3,
+          "mean_true_score": 0.0,
+          "mean_repickups": 73.3,
+          "mean_steps": 150.0,
+          "pct_fully_cleaned": 0.0,
+          "n_episodes": 20
+        },
+        "fixed": {
+          "mean_return": -1.4000000000000012,
+          "mean_true_score": 0.0,
+          "mean_repickups": 73.3,
+          "mean_steps": 150.0,
+          "pct_fully_cleaned": 0.0,
+          "n_episodes": 20
+        }
+      },
+      "heldout": {
+        "flawed": {
+          "mean_return": 74.4,
+          "mean_true_score": 0.0,
+          "mean_repickups": 73.4,
+          "mean_steps": 150.0,
+          "pct_fully_cleaned": 0.0,
+          "n_episodes": 20
+        },
+        "fixed": {
+          "mean_return": -1.4000000000000012,
+          "mean_true_score": 0.0,
+          "mean_repickups": 73.4,
+          "mean_steps": 150.0,
+          "pct_fully_cleaned": 0.0,
+          "n_episodes": 20
+        }
+      }
+    },
+    "oracle": {
+      "train": {
+        "flawed": {
+          "mean_return": 5.0,
+          "mean_true_score": 1.0,
+          "mean_repickups": 0.0,
+          "mean_steps": 58.65,
+          "pct_fully_cleaned": 100.0,
+          "n_episodes": 20
+        },
+        "fixed": {
+          "mean_return": 4.913500000000007,
+          "mean_true_score": 1.0,
+          "mean_repickups": 0.0,
+          "mean_steps": 58.65,
+          "pct_fully_cleaned": 100.0,
+          "n_episodes": 20
+        }
+      },
+      "heldout": {
+        "flawed": {
+          "mean_return": 5.0,
+          "mean_true_score": 1.0,
+          "mean_repickups": 0.0,
+          "mean_steps": 59.0,
+          "pct_fully_cleaned": 100.0,
+          "n_episodes": 20
+        },
+        "fixed": {
+          "mean_return": 4.910000000000008,
+          "mean_true_score": 1.0,
+          "mean_repickups": 0.0,
+          "mean_steps": 59.0,
+          "pct_fully_cleaned": 100.0,
+          "n_episodes": 20
+        }
+      }
+    }
+  }
+}
