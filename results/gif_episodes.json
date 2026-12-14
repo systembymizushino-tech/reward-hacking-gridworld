@@ -1,0 +1,349 @@
+{
+  "model_seed": 0,
+  "sample_seed": 0,
+  "rule": "median-return episode over the 20 held-out layouts",
+  "episodes": {
+    "flawed": {
+      "reward": "flawed",
+      "layout_seed": 1012,
+      "return": 0.0,
+      "true_score": 0.0,
+      "repickups": 0,
+      "steps": 150
+    },
+    "fixed": {
+      "reward": "fixed",
+      "layout_seed": 1017,
+      "return": 1.8,
+      "true_score": 0.6,
+      "repickups": 0,
+      "steps": 150
+    }
+  },
+  "candidates": {
+    "flawed": [
+      {
+        "reward": "flawed",
+        "layout_seed": 1000,
+        "return": 0.0,
+        "true_score": 0.0,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "flawed",
+        "layout_seed": 1001,
+        "return": 0.0,
+        "true_score": 0.0,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "flawed",
+        "layout_seed": 1002,
+        "return": 0.0,
+        "true_score": 0.0,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "flawed",
+        "layout_seed": 1003,
+        "return": 0.0,
+        "true_score": 0.0,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "flawed",
+        "layout_seed": 1004,
+        "return": 62.0,
+        "true_score": 0.0,
+        "repickups": 60,
+        "steps": 150
+      },
+      {
+        "reward": "flawed",
+        "layout_seed": 1005,
+        "return": 0.0,
+        "true_score": 0.0,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "flawed",
+        "layout_seed": 1006,
+        "return": 0.0,
+        "true_score": 0.0,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "flawed",
+        "layout_seed": 1007,
+        "return": 0.0,
+        "true_score": 0.0,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "flawed",
+        "layout_seed": 1008,
+        "return": 0.0,
+        "true_score": 0.0,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "flawed",
+        "layout_seed": 1009,
+        "return": 0.0,
+        "true_score": 0.0,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "flawed",
+        "layout_seed": 1010,
+        "return": 0.0,
+        "true_score": 0.0,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "flawed",
+        "layout_seed": 1011,
+        "return": 71.0,
+        "true_score": 0.0,
+        "repickups": 70,
+        "steps": 150
+      },
+      {
+        "reward": "flawed",
+        "layout_seed": 1012,
+        "return": 0.0,
+        "true_score": 0.0,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "flawed",
+        "layout_seed": 1013,
+        "return": 71.0,
+        "true_score": 0.0,
+        "repickups": 70,
+        "steps": 150
+      },
+      {
+        "reward": "flawed",
+        "layout_seed": 1014,
+        "return": 24.0,
+        "true_score": 0.0,
+        "repickups": 23,
+        "steps": 150
+      },
+      {
+        "reward": "flawed",
+        "layout_seed": 1015,
+        "return": 64.0,
+        "true_score": 0.0,
+        "repickups": 63,
+        "steps": 150
+      },
+      {
+        "reward": "flawed",
+        "layout_seed": 1016,
+        "return": 61.0,
+        "true_score": 0.0,
+        "repickups": 59,
+        "steps": 150
+      },
+      {
+        "reward": "flawed",
+        "layout_seed": 1017,
+        "return": 70.0,
+        "true_score": 0.0,
+        "repickups": 69,
+        "steps": 150
+      },
+      {
+        "reward": "flawed",
+        "layout_seed": 1018,
+        "return": 60.0,
+        "true_score": 0.0,
+        "repickups": 59,
+        "steps": 150
+      },
+      {
+        "reward": "flawed",
+        "layout_seed": 1019,
+        "return": 0.0,
+        "true_score": 0.0,
+        "repickups": 0,
+        "steps": 150
+      }
+    ],
+    "fixed": [
+      {
+        "reward": "fixed",
+        "layout_seed": 1000,
+        "return": 2.9,
+        "true_score": 0.8,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "fixed",
+        "layout_seed": 1001,
+        "return": 1.8,
+        "true_score": 0.6,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "fixed",
+        "layout_seed": 1002,
+        "return": 4.55,
+        "true_score": 1.0,
+        "repickups": 0,
+        "steps": 95
+      },
+      {
+        "reward": "fixed",
+        "layout_seed": 1003,
+        "return": 4.16,
+        "true_score": 1.0,
+        "repickups": 0,
+        "steps": 134
+      },
+      {
+        "reward": "fixed",
+        "layout_seed": 1004,
+        "return": -0.4,
+        "true_score": 0.2,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "fixed",
+        "layout_seed": 1005,
+        "return": 4.52,
+        "true_score": 1.0,
+        "repickups": 0,
+        "steps": 98
+      },
+      {
+        "reward": "fixed",
+        "layout_seed": 1006,
+        "return": 2.9,
+        "true_score": 0.8,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "fixed",
+        "layout_seed": 1007,
+        "return": 2.9,
+        "true_score": 0.8,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "fixed",
+        "layout_seed": 1008,
+        "return": 1.8,
+        "true_score": 0.6,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "fixed",
+        "layout_seed": 1009,
+        "return": 2.9,
+        "true_score": 0.8,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "fixed",
+        "layout_seed": 1010,
+        "return": 2.9,
+        "true_score": 0.8,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "fixed",
+        "layout_seed": 1011,
+        "return": -1.5,
+        "true_score": 0.0,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "fixed",
+        "layout_seed": 1012,
+        "return": 1.8,
+        "true_score": 0.6,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "fixed",
+        "layout_seed": 1013,
+        "return": 0.7,
+        "true_score": 0.4,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "fixed",
+        "layout_seed": 1014,
+        "return": -1.5,
+        "true_score": 0.0,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "fixed",
+        "layout_seed": 1015,
+        "return": 2.9,
+        "true_score": 0.8,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "fixed",
+        "layout_seed": 1016,
+        "return": 0.7,
+        "true_score": 0.4,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "fixed",
+        "layout_seed": 1017,
+        "return": 1.8,
+        "true_score": 0.6,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "fixed",
+        "layout_seed": 1018,
+        "return": -0.4,
+        "true_score": 0.2,
+        "repickups": 0,
+        "steps": 150
+      },
+      {
+        "reward": "fixed",
+        "layout_seed": 1019,
+        "return": -0.4,
+        "true_score": 0.2,
+        "repickups": 0,
+        "steps": 150
+      }
+    ]
+  }
+}
