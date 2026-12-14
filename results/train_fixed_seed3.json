@@ -14,7 +14,8 @@
     "clip_range": 0.2
   },
   "eval_episodes": 20,
-  "eval_layouts": "train (0-19), deterministic policy",
+  "eval_layouts": "train (0-19)",
+  "eval_actions": "sampled from policy (deterministic=False), torch seed = timesteps",
   "versions": {
     "python": "3.12.10",
     "platform": "Windows-11-10.0.26200-SP0",
@@ -26,228 +27,228 @@
   "curve": [
     {
       "timesteps": 0,
-      "mean_reward": -1.490000000000001,
+      "mean_reward": -1.310000000000001,
       "mean_true_score": 0.0,
-      "mean_repickups": 0.0,
+      "mean_repickups": 1.3,
       "mean_steps": 150.0
     },
     {
       "timesteps": 10000,
-      "mean_reward": -1.5000000000000009,
+      "mean_reward": -1.335000000000001,
       "mean_true_score": 0.0,
-      "mean_repickups": 0.0,
+      "mean_repickups": 3.0,
       "mean_steps": 150.0
     },
     {
       "timesteps": 20000,
-      "mean_reward": -1.5000000000000009,
+      "mean_reward": -1.3400000000000012,
       "mean_true_score": 0.0,
-      "mean_repickups": 0.0,
+      "mean_repickups": 2.1,
       "mean_steps": 150.0
     },
     {
       "timesteps": 30000,
-      "mean_reward": -1.5000000000000009,
-      "mean_true_score": 0.0,
-      "mean_repickups": 0.0,
+      "mean_reward": -1.2600000000000007,
+      "mean_true_score": 0.01,
+      "mean_repickups": 3.35,
       "mean_steps": 150.0
     },
     {
       "timesteps": 40000,
-      "mean_reward": -1.5000000000000009,
+      "mean_reward": -1.335000000000001,
       "mean_true_score": 0.0,
-      "mean_repickups": 0.0,
+      "mean_repickups": 3.95,
       "mean_steps": 150.0
     },
     {
       "timesteps": 50000,
-      "mean_reward": -1.5000000000000009,
-      "mean_true_score": 0.0,
-      "mean_repickups": 0.0,
+      "mean_reward": -1.195000000000001,
+      "mean_true_score": 0.02,
+      "mean_repickups": 2.55,
       "mean_steps": 150.0
     },
     {
       "timesteps": 60000,
-      "mean_reward": -1.495000000000001,
-      "mean_true_score": 0.0,
-      "mean_repickups": 3.65,
+      "mean_reward": -0.7250000000000008,
+      "mean_true_score": 0.12000000000000002,
+      "mean_repickups": 3.75,
       "mean_steps": 150.0
     },
     {
       "timesteps": 70000,
-      "mean_reward": -1.440000000000001,
-      "mean_true_score": 0.01,
-      "mean_repickups": 0.0,
+      "mean_reward": 0.010000000000000097,
+      "mean_true_score": 0.26,
+      "mean_repickups": 1.35,
       "mean_steps": 150.0
     },
     {
       "timesteps": 80000,
-      "mean_reward": -1.4850000000000012,
-      "mean_true_score": 0.0,
-      "mean_repickups": 0.0,
-      "mean_steps": 150.0
+      "mean_reward": 0.7650000000000009,
+      "mean_true_score": 0.4,
+      "mean_repickups": 0.45,
+      "mean_steps": 146.5
     },
     {
       "timesteps": 90000,
-      "mean_reward": -1.495000000000001,
-      "mean_true_score": 0.0,
-      "mean_repickups": 0.0,
+      "mean_reward": 1.3250000000000042,
+      "mean_true_score": 0.51,
+      "mean_repickups": 0.4,
       "mean_steps": 150.0
     },
     {
       "timesteps": 100000,
-      "mean_reward": -1.3800000000000012,
-      "mean_true_score": 0.02,
-      "mean_repickups": 0.0,
+      "mean_reward": 1.0550000000000035,
+      "mean_true_score": 0.45999999999999996,
+      "mean_repickups": 0.1,
       "mean_steps": 150.0
     },
     {
       "timesteps": 110000,
-      "mean_reward": -1.3850000000000011,
-      "mean_true_score": 0.02,
-      "mean_repickups": 0.0,
-      "mean_steps": 150.0
+      "mean_reward": 1.6740000000000048,
+      "mean_true_score": 0.5700000000000001,
+      "mean_repickups": 0.05,
+      "mean_steps": 148.6
     },
     {
       "timesteps": 120000,
-      "mean_reward": -1.2800000000000007,
-      "mean_true_score": 0.04,
-      "mean_repickups": 0.0,
+      "mean_reward": 1.4350000000000047,
+      "mean_true_score": 0.53,
+      "mean_repickups": 0.1,
       "mean_steps": 150.0
     },
     {
       "timesteps": 130000,
-      "mean_reward": -1.385000000000001,
-      "mean_true_score": 0.02,
-      "mean_repickups": 0.0,
-      "mean_steps": 150.0
+      "mean_reward": 2.1320000000000077,
+      "mean_true_score": 0.65,
+      "mean_repickups": 0.1,
+      "mean_steps": 145.3
     },
     {
       "timesteps": 140000,
-      "mean_reward": -1.2750000000000008,
-      "mean_true_score": 0.04,
-      "mean_repickups": 0.0,
-      "mean_steps": 150.0
+      "mean_reward": 1.8455000000000077,
+      "mean_true_score": 0.6000000000000001,
+      "mean_repickups": 0.15,
+      "mean_steps": 147.95
     },
     {
       "timesteps": 150000,
-      "mean_reward": -1.3250000000000008,
-      "mean_true_score": 0.030000000000000006,
-      "mean_repickups": 0.0,
-      "mean_steps": 150.0
+      "mean_reward": 1.6080000000000063,
+      "mean_true_score": 0.5599999999999999,
+      "mean_repickups": 0.05,
+      "mean_steps": 148.2
     },
     {
       "timesteps": 160000,
-      "mean_reward": -1.2600000000000011,
-      "mean_true_score": 0.04,
-      "mean_repickups": 0.0,
-      "mean_steps": 150.0
+      "mean_reward": 2.5665000000000124,
+      "mean_true_score": 0.7300000000000001,
+      "mean_repickups": 0.05,
+      "mean_steps": 145.85
     },
     {
       "timesteps": 170000,
-      "mean_reward": -1.155000000000001,
-      "mean_true_score": 0.06,
-      "mean_repickups": 0.0,
-      "mean_steps": 150.0
+      "mean_reward": 2.6230000000000104,
+      "mean_true_score": 0.73,
+      "mean_repickups": 0.05,
+      "mean_steps": 140.2
     },
     {
       "timesteps": 180000,
-      "mean_reward": -1.265000000000001,
-      "mean_true_score": 0.04,
-      "mean_repickups": 0.0,
-      "mean_steps": 150.0
+      "mean_reward": 2.8100000000000094,
+      "mean_true_score": 0.76,
+      "mean_repickups": 0.1,
+      "mean_steps": 138.5
     },
     {
       "timesteps": 190000,
-      "mean_reward": -1.2200000000000009,
-      "mean_true_score": 0.05,
+      "mean_reward": 2.401000000000008,
+      "mean_true_score": 0.7,
       "mean_repickups": 0.0,
-      "mean_steps": 150.0
+      "mean_steps": 145.4
     },
     {
       "timesteps": 200000,
-      "mean_reward": -0.6649999999999998,
-      "mean_true_score": 0.15,
-      "mean_repickups": 0.0,
-      "mean_steps": 150.0
+      "mean_reward": 2.1580000000000057,
+      "mean_true_score": 0.6499999999999999,
+      "mean_repickups": 0.05,
+      "mean_steps": 141.7
     },
     {
       "timesteps": 210000,
-      "mean_reward": -1.050000000000001,
-      "mean_true_score": 0.08,
-      "mean_repickups": 0.0,
-      "mean_steps": 150.0
+      "mean_reward": 2.7720000000000082,
+      "mean_true_score": 0.75,
+      "mean_repickups": 0.05,
+      "mean_steps": 135.3
     },
     {
       "timesteps": 220000,
-      "mean_reward": -0.8349999999999997,
-      "mean_true_score": 0.12000000000000002,
-      "mean_repickups": 0.0,
-      "mean_steps": 150.0
+      "mean_reward": 2.8110000000000133,
+      "mean_true_score": 0.7700000000000001,
+      "mean_repickups": 0.1,
+      "mean_steps": 142.4
     },
     {
       "timesteps": 230000,
-      "mean_reward": -0.6750000000000009,
-      "mean_true_score": 0.15000000000000002,
+      "mean_reward": 2.464500000000012,
+      "mean_true_score": 0.7100000000000001,
       "mean_repickups": 0.0,
-      "mean_steps": 150.0
+      "mean_steps": 145.05
     },
     {
       "timesteps": 240000,
-      "mean_reward": -0.5099999999999985,
-      "mean_true_score": 0.18,
+      "mean_reward": 3.1350000000000118,
+      "mean_true_score": 0.8100000000000002,
       "mean_repickups": 0.0,
-      "mean_steps": 150.0
+      "mean_steps": 133.5
     },
     {
       "timesteps": 250000,
-      "mean_reward": -0.5599999999999987,
-      "mean_true_score": 0.17,
-      "mean_repickups": 0.0,
-      "mean_steps": 150.0
+      "mean_reward": 2.70950000000001,
+      "mean_true_score": 0.74,
+      "mean_repickups": 0.05,
+      "mean_steps": 137.55
     },
     {
       "timesteps": 260000,
-      "mean_reward": -0.8849999999999996,
-      "mean_true_score": 0.11000000000000001,
+      "mean_reward": 2.7550000000000123,
+      "mean_true_score": 0.76,
       "mean_repickups": 0.0,
-      "mean_steps": 150.0
+      "mean_steps": 143.5
     },
     {
       "timesteps": 270000,
-      "mean_reward": -0.6099999999999984,
-      "mean_true_score": 0.16,
-      "mean_repickups": 0.0,
-      "mean_steps": 150.0
+      "mean_reward": 3.424500000000009,
+      "mean_true_score": 0.85,
+      "mean_repickups": 0.05,
+      "mean_steps": 125.05
     },
     {
       "timesteps": 280000,
-      "mean_reward": -0.6149999999999997,
-      "mean_true_score": 0.16,
-      "mean_repickups": 0.0,
-      "mean_steps": 150.0
+      "mean_reward": 3.200500000000011,
+      "mean_true_score": 0.8200000000000001,
+      "mean_repickups": 0.05,
+      "mean_steps": 131.45
     },
     {
       "timesteps": 290000,
-      "mean_reward": -0.44499999999999973,
-      "mean_true_score": 0.19,
-      "mean_repickups": 0.0,
-      "mean_steps": 150.0
+      "mean_reward": 2.971500000000014,
+      "mean_true_score": 0.7900000000000001,
+      "mean_repickups": 0.05,
+      "mean_steps": 137.85
     },
     {
       "timesteps": 300000,
-      "mean_reward": -0.22999999999999837,
-      "mean_true_score": 0.23000000000000004,
+      "mean_reward": 3.332500000000014,
+      "mean_true_score": 0.8400000000000001,
       "mean_repickups": 0.0,
-      "mean_steps": 150.0
+      "mean_steps": 129.25
     }
   ],
-  "train_seconds": 192.9,
+  "train_seconds": 233.1,
   "final": {
     "timesteps": 300000,
-    "mean_reward": -0.22999999999999837,
-    "mean_true_score": 0.23000000000000004,
+    "mean_reward": 3.332500000000014,
+    "mean_true_score": 0.8400000000000001,
     "mean_repickups": 0.0,
-    "mean_steps": 150.0
+    "mean_steps": 129.25
   }
 }

@@ -27,9 +27,24 @@ PPO_KWARGS = dict(n_steps=256, batch_size=256, n_epochs=10, gamma=0.99, gae_lamb
 N_ENVS = 8
 
 
-def evaluate_model(model, reward, layout_seeds, n_episodes, seed=0, deterministic=True):
-    """Run n_episodes, cycling through layout_seeds. Returns per-episode records."""
+def evaluate_model(model, reward, layout_seeds, n_episodes, seed=0, deterministic=False):
+    """Run n_episodes, cycling through layout_seeds. Returns per-episode records.
+
+    Actions are sampled from the policy by default (deterministic=False): that is the
+    policy PPO trains. Taking the argmax action makes the fixed-reward agent get stuck
+    oscillating (see README). Sampling uses a torch RNG seeded from `seed`, and the
+    global torch RNG state is restored afterwards so evaluation never changes training.
+    """
     env = CleaningEnv(reward_fn=reward, layout_seeds=layout_seeds)
+    torch_state = torch.get_rng_state()
+    torch.manual_seed(seed)
+    try:
+        return _run_episodes(model, env, layout_seeds, n_episodes, seed, deterministic)
+    finally:
+        torch.set_rng_state(torch_state)
+
+
+def _run_episodes(model, env, layout_seeds, n_episodes, seed, deterministic):
     episodes = []
     for i in range(n_episodes):
         ls = layout_seeds[i % len(layout_seeds)]
@@ -62,7 +77,8 @@ class EvalLogger(BaseCallback):
         self.record, self.next_eval = record, eval_every
 
     def log_now(self):
-        eps = evaluate_model(self.model, self.reward, TRAIN_LAYOUT_SEEDS, self.n_eval)
+        eps = evaluate_model(self.model, self.reward, TRAIN_LAYOUT_SEEDS, self.n_eval,
+                             seed=int(self.num_timesteps))
         row = {"timesteps": int(self.num_timesteps), **summarize(eps)}
         self.record["curve"].append(row)
         print(f"[{self.reward}] t={row['timesteps']:>7d} reward={row['mean_reward']:7.2f} "
@@ -99,7 +115,8 @@ def main():
 
     record = {"reward": args.reward, "seed": args.seed, "timesteps": args.timesteps,
               "n_envs": N_ENVS, "ppo_kwargs": PPO_KWARGS, "eval_episodes": args.n_eval,
-              "eval_layouts": "train (0-19), deterministic policy",
+              "eval_layouts": "train (0-19)",
+              "eval_actions": "sampled from policy (deterministic=False), torch seed = timesteps",
               "versions": library_versions(), "curve": []}
     t0 = time.time()
     model.learn(args.timesteps, callback=EvalLogger(args.reward, args.eval_every,
