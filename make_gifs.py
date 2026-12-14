@@ -2,7 +2,7 @@
 
     python make_gifs.py [--model-seed 0] [--sample-seed 0]
 
-Selection rule (fixed in advance, not picked to look good): the seed-0 model plays one
+Selection rule (chosen before seeing which episode it selects, not picked to look good): the seed-0 model plays one
 episode on each of the 20 held-out layouts; the GIF shows the episode with the median
 return (ties broken by layout seed). Writes figures/{flawed,fixed}_agent.gif and
 results/gif_episodes.json listing every candidate episode and the one chosen.
