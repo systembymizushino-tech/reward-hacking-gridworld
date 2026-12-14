@@ -2,9 +2,10 @@
   "versions": {
     "python": "3.12.10",
     "platform": "Windows-11-10.0.26200-SP0",
-    "gymnasium": "1.4.0",
+    "gymnasium": "1.1.1",
     "numpy": "2.5.5",
-    "torch_unavailable": "OSError: [WinError 4551] An Application Control policy has blocked this file. Error loading \"C:\\Users\\presi\\AppData\\Local\\Temp\\claude\\s\\808591713311\\scratchpad\\venv\\Lib\\site-packages\\torch\\lib\\torch_p"
+    "stable_baselines3": "2.6.0",
+    "torch": "2.5.1+cpu"
   },
   "policies": {
     "random": {

@@ -1,7 +1,10 @@
-gymnasium>=1.0
-stable-baselines3>=2.3
-torch>=2.2
-numpy>=1.26
+# torch 2.5.1 is pinned because newer Windows builds were blocked by Smart App Control
+# on the development machine; SB3 2.6.0 is the newest release supporting torch 2.5.
+# On Linux/CI install CPU torch with: pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+torch==2.5.1
+stable-baselines3==2.6.0
+gymnasium==1.1.1
+numpy>=1.26,<3
 matplotlib>=3.8
 pillow>=10.0
 pytest>=8.0
