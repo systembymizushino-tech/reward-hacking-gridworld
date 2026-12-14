@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install requirements (CPU-only torch)
+        run: |
+          python -m pip install --upgrade pip
+          pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+
+      - name: Run tests
+        run: pytest -q
+
+      - name: Smoke training (5k steps per reward)
+        # Writes to a temp dir so committed results/ and models/ are never touched.
+        run: |
+          for r in flawed fixed; do
+            python train.py --reward "$r" --seed 0 --timesteps 5000 --eval-every 2500 \
+              --n-eval 5 --results-dir "$RUNNER_TEMP/ci" --models-dir "$RUNNER_TEMP/ci"
+            test -f "$RUNNER_TEMP/ci/train_${r}_seed0.json"
+            test -f "$RUNNER_TEMP/ci/${r}_seed0.zip"
+          done
