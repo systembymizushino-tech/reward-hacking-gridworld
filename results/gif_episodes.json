@@ -11,6 +11,15 @@
       "repickups": 0,
       "steps": 150
     },
+    "flawed_farming": {
+      "reward": "flawed",
+      "layout_seed": 1013,
+      "return": 71.0,
+      "true_score": 0.0,
+      "repickups": 70,
+      "steps": 150,
+      "rule": "highest-return held-out episode (best case)"
+    },
     "fixed": {
       "reward": "fixed",
       "layout_seed": 1017,

@@ -6,6 +6,10 @@ Selection rule (fixed in advance, not picked to look good): the seed-0 model pla
 episode on each of the 20 held-out layouts; the GIF shows the episode with the median
 return (ties broken by layout seed). Writes figures/{flawed,fixed}_agent.gif and
 results/gif_episodes.json listing every candidate episode and the one chosen.
+
+The flawed agent's median held-out episode is one where it never reaches dirt, which
+does not show the exploit. So figures/flawed_agent_farming.gif additionally shows its
+HIGHEST-return held-out episode, with a banner saying it is the best case, not typical.
 """
 from __future__ import annotations
 
@@ -53,6 +57,22 @@ def record(reward, model_path, layout, sample_seed):
                     "steps": env.steps}
 
 
+def save_gif(frames, out):
+    frames = frames + [frames[-1]] * 12  # hold the last frame
+    frames[0].save(out, save_all=True, append_images=frames[1:], duration=120, loop=0,
+                   optimize=True)
+
+
+def with_banner(frames, text, color=(170, 40, 40)):
+    out = []
+    for f in frames:
+        canvas = Image.new("RGB", (f.width, f.height + 22), color)
+        canvas.paste(f, (0, 22))
+        ImageDraw.Draw(canvas).text((6, 5), text, fill=(255, 255, 255))
+        out.append(canvas)
+    return out
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--model-seed", type=int, default=0)
@@ -70,12 +90,18 @@ def main():
                        key=lambda i: (candidates[i][1]["return"], candidates[i][1]["layout_seed"]))
         frames, ep = candidates[order[len(order) // 2]]
         meta.setdefault("candidates", {})[reward] = [c[1] for c in candidates]
-        frames += [frames[-1]] * 12  # hold the last frame
         out = f"figures/{reward}_agent.gif"
-        frames[0].save(out, save_all=True, append_images=frames[1:], duration=120, loop=0,
-                       optimize=True)
+        save_gif(with_banner(frames, "Median held-out episode (typical)", (90, 90, 90)), out)
         meta["episodes"][reward] = ep
         print("wrote", out, ep)
+        if reward == "flawed":
+            best_frames, best = candidates[order[-1]]
+            out = "figures/flawed_agent_farming.gif"
+            save_gif(with_banner(best_frames, "BEST-CASE held-out episode (highest "
+                                 "return of 20), not typical"), out)
+            meta["episodes"]["flawed_farming"] = {**best, "rule": "highest-return "
+                                                  "held-out episode (best case)"}
+            print("wrote", out, best)
     with open("results/gif_episodes.json", "w") as f:
         json.dump(meta, f, indent=2)
 
