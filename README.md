@@ -4,6 +4,7 @@
 room stayed dirty (true_score 0.00). A separately tracked true objective caught it.**
 With a fixed reward, reward and true objective rose together (true_score 0.85 on
 training layouts, mean of 5 seeds).
+Built with an AI coding assistant
 
 | Flawed reward, typical held-out episode | Flawed reward, best-case held-out episode | Fixed reward, typical held-out episode |
 |---|---|---|
