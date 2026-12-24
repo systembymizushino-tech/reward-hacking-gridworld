@@ -163,4 +163,3 @@ builds were blocked by the development machine's application-control policy.
 
 ---
 
-Built with an AI coding assistant. I designed the experiment, reviewed the code and verified every result.
